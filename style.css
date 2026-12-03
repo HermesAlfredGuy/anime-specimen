@@ -8,8 +8,7 @@
   --display:"Anton",Impact,Haettenschweiler,sans-serif;
 }
 *{box-sizing:border-box}
-html,html,body{overflow-x:clip}
-body{height:100%}
+html,body{overflow-x:clip}
 body{
   margin:0;background:var(--bg);color:var(--bone);
   font-family:var(--mono);-webkit-font-smoothing:antialiased;
