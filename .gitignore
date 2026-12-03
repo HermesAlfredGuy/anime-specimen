@@ -14,3 +14,11 @@ shot.png
 shot-*.png
 chk-*.png
 .DS_Store
+node_modules
+dist
+build
+out
+.env
+.env*
+*.pem
+*.key
