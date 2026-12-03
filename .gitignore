@@ -1,0 +1,16 @@
+node_modules/
+dist/
+frames/
+film/
+film2/
+film3/
+film4/
+demo-frames/
+qa/
+qa2/
+qa3/
+*.mp4
+shot.png
+shot-*.png
+chk-*.png
+.DS_Store

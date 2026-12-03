@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Specimen 05 — Anime.js v5</title>
+<meta name="description" content="A kinetic-type specimen built on Anime.js v5: keyframes, 3D transforms and a timeline you can drag.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#08080a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2308080a'/><rect x='9' y='9' width='14' height='14' transform='rotate(45 16 16)' fill='%23ff4a1c'/></svg>">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Specimen 05 — Anime.js v5">
+<meta property="og:description" content="A kinetic-type specimen: 3D letters, keyframes and a timeline you can drag. Built on Anime.js v5.">
+<meta property="og:image" content="https://hermesalfredguy.github.io/anime-specimen/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="frame" aria-hidden="true"></div>
+
+<header class="meta">
+  <span>SPECIMEN&nbsp;05</span>
+  <span class="meta__mid">ANIME.JS <b>v5</b></span>
+  <span class="meta__end">KEYFRAMES / 3D / LIVE</span>
+</header>
+
+<main class="stage" id="stage">
+  <div class="drift" aria-hidden="true">
+    <span class="drift__row drift__row--a">ANIME.JS V5 · KEYFRAMES · 3D · LIVE · ANIME.JS V5 · KEYFRAMES · 3D · LIVE ·</span>
+    <span class="drift__row drift__row--c">ANIME.JS V5 · KEYFRAMES · 3D · LIVE · ANIME.JS V5 · KEYFRAMES · 3D · LIVE · ANIME.JS V5 · KEYFRAMES · 3D · LIVE · ANIME.JS V5 · KEYFRAMES · 3D · LIVE ·</span>
+    <span class="drift__row drift__row--b">SPECIMEN 05 · TIMELINE · EASE · SPECIMEN 05 · TIMELINE · EASE ·</span>
+  </div>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="grid" aria-hidden="true"></div>
+
+  <div class="word" id="word" aria-label="Anime">
+    <span class="ltr" data-i="0">A</span><span class="ltr" data-i="1">N</span><span class="ltr" data-i="2">I</span><span class="ltr" data-i="3">M</span><span class="ltr" data-i="4">E</span>
+    <span class="tag">.js&nbsp;v5</span>
+  </div>
+
+  <div class="caption" id="caption" aria-live="polite">
+    <span class="cap is-on" data-phase="0">ASSEMBLE</span>
+    <span class="cap" data-phase="1">ROTATE</span>
+    <span class="cap" data-phase="2">COMPRESS</span>
+    <span class="cap" data-phase="3">SNAP</span>
+    <span class="cap" data-phase="4">SETTLE</span>
+  </div>
+  <div class="rule"><i id="rule"></i></div>
+</main>
+
+<footer class="controls">
+  <button class="play" id="play" aria-label="Play or pause">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path class="ico-play" d="M8 5l11 7-11 7z"/><g class="ico-pause"><rect x="7" y="5" width="3.4" height="14"/><rect x="13.6" y="5" width="3.4" height="14"/></g></svg>
+  </button>
+
+  <div class="track" id="track" role="slider" aria-label="Timeline scrubber" aria-valuemin="0" aria-valuemax="3.6" aria-valuenow="0" tabindex="0">
+    <div class="track__line"><i class="track__fill" id="fill"></i></div>
+    <div class="ticks" id="ticks">
+      <button class="tick" data-t="0"    style="--p:0"><span>0.0</span></button>
+      <button class="tick" data-t="0.9"  style="--p:25"><span>0.9</span></button>
+      <button class="tick" data-t="1.5"  style="--p:41.67"><span>1.5</span></button>
+      <button class="tick" data-t="2.1"  style="--p:58.33"><span>2.1</span></button>
+      <button class="tick" data-t="2.7"  style="--p:75"><span>2.7</span></button>
+      <button class="tick" data-t="3.6"  style="--p:100"><span>3.6</span></button>
+    </div>
+    <div class="head" id="head"><i></i></div>
+  </div>
+
+  <div class="readout"><b id="time">0.00</b><span>/ 3.60s</span></div>
+
+  <button class="ease" id="ease" aria-label="Change easing">EASE · <b id="easeName">EXPO</b></button>
+</footer>
+
+<p class="hint" id="hint">drag the timeline</p>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
